@@ -8,7 +8,9 @@ Open files, inspect symbols, browse references and move through your code
 without leaving the keyboard. MoleKey keeps these navigation tools together,
 backs up settings before changing them and provides one-click recovery.
 
-## Coming in 0.40.3 — Comment Snippets
+## New in 0.40.3 — Comment Snippets
+
+[Download MoleKey 0.40.3 for Visual Studio](https://github.com/BaeBulDuGi/molekey/releases/download/v0.40.3/MoleKey.vsix) · [Release notes](https://github.com/BaeBulDuGi/molekey/releases/tag/v0.40.3)
 
 Type `//` on a blank line and press **Tab** to start a section heading.
 MoleKey keeps your indentation and places the caret (`│`) between two dividers.

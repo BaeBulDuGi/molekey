@@ -1,6 +1,6 @@
 # MoleKey 0.40.3 주석 스니펫 사용법
 
-> 0.40.3 배포 예정 기능입니다. [English guide](comment-snippets.md)
+[0.40.3 설치 파일 다운로드](https://github.com/BaeBulDuGi/molekey/releases/download/v0.40.3/MoleKey.vsix) · [English guide](comment-snippets.md)
 
 코드 구역을 나눌 때마다 구분선을 직접 그릴 필요가 없습니다. Visual Studio 코드 편집기에서 빈 줄에 `//`를 입력하고 바로 **Tab**을 누르세요. 기본 설정에서는 다음과 같은 주석이 생깁니다.
 

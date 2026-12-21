@@ -1,6 +1,6 @@
 # MoleKey 0.40.3 — Comment Snippets
 
-> Preview for the upcoming 0.40.3 release. [한국어 사용법](comment-snippets.ko.md)
+[Download 0.40.3](https://github.com/BaeBulDuGi/molekey/releases/download/v0.40.3/MoleKey.vsix) · [한국어 사용법](comment-snippets.ko.md)
 
 Type `//` on a blank line in Visual Studio and press **Tab**. Start typing a
 section heading immediately. The `│` below shows where the caret lands.

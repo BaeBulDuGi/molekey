@@ -3,7 +3,7 @@
 User-facing changes per released version. Versions not listed were internal
 iterations. Dates are release dates.
 
-## Unreleased — 0.40.3 preview
+## 0.40.3 — 2026-12-21
 
 - Expand `//` on a blank line with **Tab** to insert an indented section divider.
 - Choose from seven editable presets including `//todo`, `//fix`, `//file`,
