@@ -8,6 +8,24 @@ Open files, inspect symbols, browse references and move through your code
 without leaving the keyboard. MoleKey keeps these navigation tools together,
 backs up settings before changing them and provides one-click recovery.
 
+## Coming in 0.40.3 — Comment Snippets
+
+Type `//` on a blank line and press **Tab** to start a section heading.
+MoleKey keeps your indentation and places the caret (`│`) between two dividers.
+
+```cpp
+//--------------------------------------------------
+// │
+//--------------------------------------------------
+```
+
+The divider is enabled by default in 0.40.3. Under **Tools → Options → MoleKey →
+Comment Snippets → Add preset**, choose a dated TODO, FIXME reminder, file
+header, function summary, note or change history entry. **Add missing presets**
+keeps existing shortcuts intact.
+
+[English guide](docs/comment-snippets.md) · [한국어 사용법](docs/comment-snippets.ko.md)
+
 ## Install
 
 Get it from the

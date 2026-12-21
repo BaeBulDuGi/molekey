@@ -3,6 +3,15 @@
 User-facing changes per released version. Versions not listed were internal
 iterations. Dates are release dates.
 
+## Unreleased — 0.40.3 preview
+
+- Expand `//` on a blank line with **Tab** to insert an indented section divider.
+- Choose from seven editable presets including `//todo`, `//fix`, `//file`,
+  `//func`, `//note` and `//history`. Add missing presets without overwriting
+  existing shortcuts, including disabled ones.
+- Preview templates with local date, time, file name, path and caret position.
+  [See examples](docs/comment-snippets.md) · [한국어 사용법](docs/comment-snippets.ko.md)
+
 ## 0.38.3 — 2026-10-27
 
 - Repair missing F12 on Go to Definition once per VS instance, even when the
